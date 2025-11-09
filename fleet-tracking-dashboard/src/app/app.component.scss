@@ -1,0 +1,50 @@
+:root {
+  --primary: #0B6CF5;
+  --bg: #F5F7FA;
+  --card: #fff;
+  --text: #0B1B2E;
+}
+
+.layout {
+  height: 100vh;
+  background: var(--bg);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  gap: 12px;
+  padding: 0 16px;
+}
+
+.brand {
+  font-weight: 600;
+  margin-left: 8px;
+  color: white;
+}
+
+.spacer { flex: 1 1 auto; }
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 16px;
+  padding: 16px;
+  height: calc(100vh - 64px);
+}
+
+.map-area {
+  background: var(--card);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.right-dock {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  padding: 8px;
+}
