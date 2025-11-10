@@ -1,4 +1,5 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, signal } from '@angular/core';
+import { SimulationService } from '../../core/services/simulation.service';
 import { TripCardsComponent } from '../trip-cards/trip-cards.component';
 // import { Trip } from '../../core/models/trip.model';
 
@@ -20,4 +21,30 @@ export class DashboardComponent {
     endTime: '2024-06-01T12:00:00Z',
     status: 'completed' as const
   };
+  // simulation controls
+  playing = signal(false);
+
+  constructor(private sim: SimulationService) {}
+
+  async togglePlay() {
+    const next = !this.playing();
+    this.playing.set(next);
+    if (next) {
+      try {
+        await this.sim.loadAll();
+      } catch (e) {
+        console.error('Failed to load simulation data', e);
+        this.playing.set(false);
+        return;
+      }
+      this.sim.start();
+    } else {
+      this.sim.pause();
+    }
+  }
+
+  setSpeed(mult: any) {
+    const n = Number(mult) || 1;
+    this.sim.setSpeed(n);
+  }
 };

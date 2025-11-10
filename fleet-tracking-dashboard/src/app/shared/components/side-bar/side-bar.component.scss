@@ -14,9 +14,27 @@
 
 	.header { display: flex; align-items: center; }
 
+	.branding { display: flex; align-items: center; gap: 8px; }
+
+	.brand-placeholder { height: 40px; width: 40px; background: transparent; border-radius: 6px; }
+
 	.toggle-btn {
-		background: transparent; border: none; cursor: pointer; padding: 6px; border-radius: 6px;
+		background: transparent; border: none; cursor: pointer; padding: 6px; border-radius: 6px; color: #cbd5e1;
 	}
+
+	.nav-list { padding: 16px 12px; display: flex; flex-direction: column; gap: 6px; }
+
+	.nav-item {
+		display: flex; align-items: center; padding: 8px 10px; border-radius: 8px; color: #cbd5e1; text-decoration: none; cursor: pointer;
+	}
+
+	.nav-item:hover { background: #0f1724; color: #e6eef8; }
+
+	.nav-item.active { background: #0f1724; }
+
+	.nav-icon { width: 10px; height: 10px; border-radius: 9999px; background: #2dd4bf; margin-right: 10px; flex: 0 0 auto; }
+
+	.nav-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 	.reopen-btn {
 		position: absolute;
@@ -37,3 +55,5 @@
 
 /* ensure links align when collapsed */
 .app-sidebar nav a { align-items: center; }
+
+.app-sidebar.collapsed .nav-label { display: none; }

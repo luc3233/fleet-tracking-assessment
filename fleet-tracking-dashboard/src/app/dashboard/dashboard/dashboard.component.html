@@ -1,3 +1,17 @@
-<p>dashboard works!</p>
-<!-- <app-trip-card [trip]="trip"></app-trip-card> -->
+<div class="dashboard-controls">
+	<button class="play-btn" (click)="togglePlay()" aria-label="Play/Pause simulation">
+		<svg *ngIf="!playing()" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M6 4l15 8-15 8V4z"/></svg>
+		<svg *ngIf="playing()" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z"/></svg>
+	</button>
+
+	<label class="speed-label">Speed</label>
+
+	<select (change)="setSpeed($any($event.target).value)" class="speed-select" aria-label="Playback speed">
+		<option value="0.5">0.5x</option>
+		<option value="1" selected>1x</option>
+		<option value="2">2x</option>
+	</select>
+</div>
+
+<!-- dashboard content -->
 <app-trip-cards [trips]="[trip]"></app-trip-cards>

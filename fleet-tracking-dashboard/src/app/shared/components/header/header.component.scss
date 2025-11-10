@@ -1,86 +1,47 @@
-/* Header component styles
-	 These duplicate the key utility classes used in the template so the header
-	 behaves the same even without Tailwind at runtime. The rules are scoped to
-	 the component and match the classes present in `header.component.html`.
+/* Component-scoped header styles
+   Semantic structure replaced utility classes in the template. Keep styles
+   focused and minimal so the header remains independent of global utilities.
 */
 
-/* wrapper minimum height used in template */
-.min-h-16 { min-height: 4rem; }
+.app-header-root { width: 100%; }
 
-header {
-	height: 4rem; /* h-16 */
-	background: #1E273A; /* bg-[#1E273A] */
-	border-bottom: 1px solid rgba(148,163,184,0.12); /* border-gray-700 subtle */
-	display: flex;
-	align-items: center; /* items-center */
-	padding-left: 1.5rem; /* px-6 -> left */
-	padding-right: 1.5rem; /* px-6 -> right */
+.app-header {
+  height: 64px;
+  background: #1E273A;
+  border-bottom: 1px solid rgba(55,65,81,0.5);
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
 }
 
-.flex { display: flex; }
-.items-center { align-items: center; }
+.branding { display: flex; align-items: center; }
 
-/* spacing helpers (used locally in template) */
-.ml-2 { margin-left: 0.5rem; }
-.ml-3 { margin-left: 0.75rem; }
-.ml-4 { margin-left: 1rem; }
-.mr-2 { margin-right: 0.5rem; }
-.ml-auto { margin-left: auto; }
-
-.space-x-4 { gap: 1rem; }
-
-/* Branding block */
-.h-10 { height: 2.5rem; }
-.w-10 { width: 2.5rem; }
-.bg-white\/10 { background: rgba(255,255,255,0.1); }
-.rounded { border-radius: 0.375rem; }
-.rounded-full { border-radius: 9999px; }
-.rounded-lg { border-radius: 0.5rem; }
-.flex.items-center.justify-center, .flex.items-center.justify-center > * { display: flex; align-items: center; justify-content: center; }
-
-.font-bold { font-weight: 700; }
-.font-medium { font-weight: 500; }
-.text-xs { font-size: 0.75rem; line-height: 1rem; }
-.text-sm { font-size: 0.875rem; line-height: 1.25rem; }
-.text-gray-400 { color: #9CA3AF; }
-
-/* Controls */
-button.p-2 {
-	padding: 0.5rem; /* p-2 */
-	background: transparent;
-	border: none;
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	border-radius: 0.5rem; /* rounded-lg */
-	cursor: pointer;
+.logo {
+  height: 40px;
+  width: 40px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
 }
 
-button.p-2:hover,
-.toggle-btn:hover { background: #202A3D; }
+.title { margin-left: 12px; }
+.app-name { font-weight: 700; }
+.app-sub { font-size: 12px; color: rgba(156,163,175,1); }
 
-/* small avatar */
-.h-8 { height: 2rem; }
-.w-8 { width: 2rem; }
-.bg-\#202a3d { background: #202a3d; }
+.welcome { margin-left: 16px; }
 
-/* playback speed select */
-select[aria-label="Playback speed"] {
-	color: #9CA3AF;
-	background: transparent;
-	border: none;
-}
+.controls { margin-left: auto; }
+.actions { display: flex; align-items: center; gap: 12px; }
+.btn { padding: 8px; border-radius: 8px; background-color: aqua; border: none; cursor: pointer; }
+.btn:hover { background: #202A3D; }
+.avatar { height: 32px; width: 32px; border-radius: 9999px; background: #202a3d; display:flex; align-items:center; justify-content:center; font-weight:500; }
 
-/* ensure svg icons size */
-svg.h-5 { height: 1.25rem; width: 1.25rem; }
-
-/* responsive: ensure header content wraps cleanly on small screens */
 @media (max-width: 640px) {
-	header { padding-left: 1rem; padding-right: 1rem; }
-	.ml-4 { margin-left: 0.5rem; }
-	.space-x-4 { gap: 0.5rem; }
+  .app-header { padding: 0 8px; }
+  .welcome { display: none; }
+  .actions { gap: 8px; }
 }
-
-/* small utility used in template */
-.text-gray-400 { color: #9CA3AF; }
 

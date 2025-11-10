@@ -1,47 +1,27 @@
-<div class="min-h-16">
-	<header class="h-16 bg-[#1E273A] border-b border-gray-700 flex items-center px-6">
-	<div class="flex items-center">
-		<!-- Branding moved from sidebar: fixed title in header -->
-		<div class="flex items-center ml-4">
-			<div class="h-10 w-10 bg-white/10 rounded flex items-center justify-center">MAP</div>
-			<div class="ml-3">
-				<div class="font-bold">MapUp</div>
-				<div class="text-xs text-gray-400">Fleet Dashboard</div>
+<div class="app-header-root">
+	<header class="app-header">
+		<div class="branding">
+			<div class="logo">MAP</div>
+			<div class="title">
+				<div class="app-name">MapUp</div>
+				<div class="app-sub">Fleet Dashboard</div>
 			</div>
 		</div>
 
-		<button class="p-2 hover:bg-[#202A3D] rounded-lg" (click)="togglePlay()" aria-label="Toggle simulation">
-			<!-- <svg *ngIf="!playing()" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path d="M6.5 5.5v9l7-4.5-7-4.5z"/></svg>
-			<svg  class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path d="M6 5h3v10H6V5zm5 0h3v10h-3V5z"/></svg> -->
-		</button>
-		<div class="ml-4">
-			<h2 class="font-medium">Welcome back, {{userName}}</h2>
-			<!-- <p class="text-sm text-gray-400">Here is what's happening with your fleet</p> -->
+		<div class="welcome">
+			<h2>Welcome back, {{userName}}</h2>
 		</div>
-	</div>
 
-	<!-- spacer pushes the controls to the right end of the header -->
-	<div class="ml-auto flex items-center space-x-4">
-		<button class="p-2 hover:bg-[#202A3D] rounded-lg" aria-label="Settings">
-			<svg  class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path d="M11.3 1.046a1 1 0 00-2.6 0l-.215.652A7.002 7.002 0 004 6.7l-.651.216a1 1 0 000 1.898L4 8.798a7.002 7.002 0 004.486 4.486l.215.651a1 1 0 001.898 0l.215-.651A7.002 7.002 0 0016 8.798l.651-.216a1 1 0 000-1.898L16 6.7a7.002 7.002 0 00-4.486-4.486l-.215-.652z"/></svg>
-		</button>
-		<button class="p-2 hover:bg-[#202A3D] rounded-lg" aria-label="Notifications">
-			<svg  class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6z"/><path d="M9 16a2 2 0 104 0H9z"/></svg>
-		</button>
-
-		<!-- sim time display -->
-		<!-- <span class="text-xs text-gray-400 mr-3" *ngIf="sim.simTime$ | async as st">{{ st | date:'shortTime' }}</span> -->
-
-		<!-- playback speed selector -->
-		<select aria-label="Playback speed" class="text-sm text-gray-400 bg-transparent border border-transparent" (change)="setSpeed($any($event.target).value)">
-			<option value="0.5">0.5x</option>
-			<option value="1" selected>1x</option>
-			<option value="2">2x</option>
-		</select>
-
-		<div class="h-8 w-8 bg-[#202a3d] rounded-full flex items-center justify-center">
-			<span class="font-medium">{{userInitials}}</span>
+		<div class="controls">
+			<div class="actions">
+				<button class="btn settings" aria-label="Settings">
+					<svg viewBox="0 0 20 20" fill="currentColor"><path d="M11.3 1.046a1 1 0 00-2.6 0l-.215.652A7.002 7.002 0 004 6.7l-.651.216a1 1 0 000 1.898L4 8.798a7.002 7.002 0 004.486 4.486l.215.651a1 1 0 001.898 0l.215-.651A7.002 7.002 0 0016 8.798l.651-.216a1 1 0 000-1.898L16 6.7a7.002 7.002 0 00-4.486-4.486l-.215-.652z"/></svg>
+				</button>
+				<button class="btn notifications" aria-label="Notifications">
+					<svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6z"/><path d="M9 16a2 2 0 104 0H9z"/></svg>
+				</button>
+				<div class="avatar">{{userInitials}}</div>
+			</div>
 		</div>
-	</div>
-</header>
+	</header>
 </div>
