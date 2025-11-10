@@ -1,11 +1,9 @@
 <aside class="app-sidebar" [class.collapsed]="sidebar.collapsed()">
 		<div class="header p-4 flex items-center justify-between">
 			<div class="flex items-center space-x-2">
-				<div class="h-10 w-10 bg-white/10 rounded flex items-center justify-center">MAP</div>
-				<div>
-					<div class="font-bold">MapUp</div>
-					<div class="text-xs text-gray-400">Fleet Dashboard</div>
-				</div>
+				<!-- branding moved to header; keep space for alignment or icons if needed -->
+				<div class="h-10 w-10 bg-transparent rounded"></div>
+				<div></div>
 			</div>
 				<!-- collapse button inside sidebar header -->
 				<button class="toggle-btn text-gray-300 hover:text-white" (click)="sidebar.toggleCollapsed()" aria-label="Toggle sidebar">
