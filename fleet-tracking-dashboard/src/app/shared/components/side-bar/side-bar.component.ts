@@ -1,6 +1,7 @@
 
 import { Component, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { SidebarService } from '../../services/sidebar.service';
 
 @Component({
   selector: 'app-sidebar',
@@ -18,6 +19,8 @@ export class SideBarComponent {
     { icon: 'chart', label: 'Analytics', path: '/analytics' },
     { icon: 'settings', label: 'Settings', path: '/settings' }
   ] as any[]);
+
+  constructor(public sidebar: SidebarService) {}
 
   setActive(label: string) { this.active.set(label); }
 }

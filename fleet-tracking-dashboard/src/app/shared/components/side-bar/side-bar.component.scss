@@ -1,0 +1,39 @@
+.app-sidebar {
+	width: 220px;
+	min-width: 220px;
+	background: transparent;
+	transition: width 200ms ease, min-width 200ms ease;
+	position: relative;
+
+	&.collapsed {
+		width: 56px;
+		min-width: 56px;
+
+		.label { display: none; }
+	}
+
+	.header { display: flex; align-items: center; }
+
+	.toggle-btn {
+		background: transparent; border: none; cursor: pointer; padding: 6px; border-radius: 6px;
+	}
+
+	.reopen-btn {
+		position: absolute;
+		right: -28px;
+		top: 12px;
+		width: 40px;
+		height: 40px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		background: #0f1724;
+		color: #cbd5e1;
+		border-radius: 8px;
+		border: 1px solid rgba(255,255,255,0.04);
+		cursor: pointer;
+	}
+}
+
+/* ensure links align when collapsed */
+.app-sidebar nav a { align-items: center; }

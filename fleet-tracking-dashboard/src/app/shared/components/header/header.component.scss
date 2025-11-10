@@ -1,0 +1,14 @@
+/* Adding styles to visually separate header and style toggle hover */
+.app-header {
+	/* visual separation: slightly lighter background and subtle shadow */
+	background: linear-gradient(180deg, #1B2330 0%, #172029 100%);
+	box-shadow: 0 1px 0 rgba(255,255,255,0.02) inset;
+}
+
+header { 
+	/* keep existing layout but strengthen separation */
+	background: transparent; /* outer header uses classes on element */
+}
+
+/* make the toggle button stand out a bit */
+.p-2:hover { background: #dfe2e7; }
