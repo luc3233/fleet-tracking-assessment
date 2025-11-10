@@ -1,1 +1,16 @@
-<p>map works!</p>
+<div class="map-container p-4 bg-[#202a3d] rounded-xl mb-6 h-80 relative">
+	<div class="absolute inset-0 flex items-center justify-center text-gray-500">Map Placeholder</div>
+
+		<!-- <div class="absolute top-4 right-4 bg-[#0f1724] text-xs text-gray-400 rounded px-2 py-1">Sim time: {{ sim.simTime$ | async | date:'shortTime' }}</div> -->
+
+	<ul class="absolute left-4 top-4 text-sm space-y-2 text-white">
+		<li *ngFor="let v of vehicles()">
+			<div class="flex items-center gap-2">
+				<span class="w-3 h-3 rounded-full bg-teal-400"></span>
+				<strong>{{v.vehicle_id}}</strong>
+				<span class="text-gray-400 text-xs">{{v.lat?.toFixed(4)}}, {{v.lng?.toFixed(4)}}</span>
+				<span class="text-gray-400 text-xs">{{v.status}}</span>
+			</div>
+		</li>
+	</ul>
+</div>

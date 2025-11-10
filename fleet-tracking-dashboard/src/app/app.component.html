@@ -1,45 +1,47 @@
-<!-- <mat-sidenav-container class="layout">
-  <mat-sidenav #sidenav mode="side" opened class="app-sidenav">
-    <app-trip-list></app-trip-list>
-  </mat-sidenav>
+<div class="min-h-screen bg-[#131720] text-gray-200">
+  <!-- Main Layout -->
+  <div class="flex">
+    <app-sidebar></app-sidebar>
 
-  <mat-sidenav-content>
-    <mat-toolbar color="primary" class="topbar">
-      <button mat-icon-button (click)="sidenav.toggle()" aria-label="Toggle sidenav">
-        <mat-icon>menu</mat-icon>
-      </button>
+    <!-- Main Content -->
+    <main class="flex-1">
+      <app-header></app-header>
 
-      <span class="brand">MapUp — Fleet Dashboard</span>
+      <!-- Dashboard Content -->
+      <div class="p-6">
+        <!-- Map Section -->
+        <section class="mb-8">
+          <div class="relative h-[400px] bg-[#1E273A] rounded-xl overflow-hidden">
+            <!-- Map Content -->
+            <app-map></app-map>
+            <div class="absolute bottom-4 left-4 text-sm text-gray-400">© montss</div>
+          </div>
+        </section>
 
-      <span class="spacer"></span>
-
-      <mat-form-field appearance="outline" class="search-field" aria-label="Search trips">
-        <mat-icon matPrefix>search</mat-icon>
-        <input matInput placeholder="Search driver or trip id" />
-      </mat-form-field>
-
-      <button mat-icon-button aria-label="Notifications">
-        <mat-icon>notifications</mat-icon>
-      </button>
-      <button mat-icon-button aria-label="User menu">
-        <mat-icon>account_circle</mat-icon>
-      </button>
-    </mat-toolbar>
-
-    <div class="main-grid">
-      <div class="map-area">
-        <app-map-view></app-map-view>
+        <!-- Stats Cards Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+          <div *ngFor="let stat of statsCards()"
+               class="p-6 bg-[#1E273A] rounded-xl"
+               [class.border-t-4]="stat.highlight"
+               [class.border-red-500]="stat.highlight === 'red'"
+               [class.border-blue-500]="stat.highlight === 'blue'"
+               [class.border-teal-400]="stat.highlight === 'teal'"
+               [class.border-yellow-400]="stat.highlight === 'yellow'">
+            <h3 class="font-semibold mb-1">{{stat.title}}</h3>
+            <p class="text-sm text-gray-400 mb-4">{{stat.subtitle}}</p>
+            <div class="flex items-baseline">
+              <span class="text-3xl font-bold">{{stat.value}}</span>
+              <span class="ml-1 text-gray-400">{{stat.unit}}</span>
+            </div>
+            <div *ngIf="stat.tasks" class="mt-4">
+              <div *ngFor="let task of stat.tasks" class="flex items-center text-sm mt-2">
+                <input type="checkbox" [checked]="task.completed" class="mr-2 accent-teal-400">
+                <span>{{task.label}}</span>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
-
-      <aside class="right-dock">
-        <app-fleet-summary></app-fleet-summary>
-        <app-simulation-controls></app-simulation-controls>
-        <app-selected-trip-mini></app-selected-trip-mini>
-      </aside>
-    </div>
-  </mat-sidenav-content>
-</mat-sidenav-container> -->
-<app-header></app-header>
-<app-sidebar></app-sidebar>
-<app-dashboard></app-dashboard>
-<router-outlet></router-outlet>
+    </main>
+  </div>
+</div>

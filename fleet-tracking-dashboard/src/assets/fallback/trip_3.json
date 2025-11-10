@@ -1,0 +1,5 @@
+[
+  { "event_id": "t3_e1", "event_type": "trip_started", "timestamp": "2025-11-03T08:00:30.000Z", "vehicle_id": "VH_003", "trip_id": "trip3", "location": { "lat": 39.7392, "lng": -104.9903 } },
+  { "event_id": "t3_e2", "event_type": "location_ping", "timestamp": "2025-11-03T08:04:00.000Z", "vehicle_id": "VH_003", "trip_id": "trip3", "location": { "lat": 39.7400, "lng": -104.9850 }, "movement": { "speed_kmh": 30 } },
+  { "event_id": "t3_e3", "event_type": "trip_cancelled", "timestamp": "2025-11-03T08:07:00.000Z", "vehicle_id": "VH_003", "trip_id": "trip3", "reason": "weather" }
+]

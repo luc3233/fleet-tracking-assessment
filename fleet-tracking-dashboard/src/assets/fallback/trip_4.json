@@ -1,0 +1,5 @@
+[
+  { "event_id": "t4_e1", "event_type": "trip_started", "timestamp": "2025-11-03T08:02:00.000Z", "vehicle_id": "VH_004", "trip_id": "trip4", "location": { "lat": 29.7604, "lng": -95.3698 } },
+  { "event_id": "t4_e2", "event_type": "device_error", "timestamp": "2025-11-03T08:05:00.000Z", "vehicle_id": "VH_004", "trip_id": "trip4", "message": "gps_signal_lost" },
+  { "event_id": "t4_e3", "event_type": "location_ping", "timestamp": "2025-11-03T08:10:00.000Z", "vehicle_id": "VH_004", "trip_id": "trip4", "location": { "lat": 29.7700, "lng": -95.3600 }, "movement": { "speed_kmh": 20 } }
+]

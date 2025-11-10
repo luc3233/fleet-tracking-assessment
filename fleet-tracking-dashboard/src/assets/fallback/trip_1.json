@@ -1,0 +1,6 @@
+[
+  { "event_id": "t1_e1", "event_type": "trip_started", "timestamp": "2025-11-03T08:00:00.000Z", "vehicle_id": "VH_001", "trip_id": "trip1", "location": { "lat": 40.7128, "lng": -74.0060 } },
+  { "event_id": "t1_e2", "event_type": "location_ping", "timestamp": "2025-11-03T08:02:00.000Z", "vehicle_id": "VH_001", "trip_id": "trip1", "location": { "lat": 40.7135, "lng": -74.0055 }, "movement": { "speed_kmh": 50 } },
+  { "event_id": "t1_e3", "event_type": "location_ping", "timestamp": "2025-11-03T08:05:00.000Z", "vehicle_id": "VH_001", "trip_id": "trip1", "location": { "lat": 40.7200, "lng": -74.0000 }, "movement": { "speed_kmh": 65 } },
+  { "event_id": "t1_e4", "event_type": "trip_completed", "timestamp": "2025-11-03T08:10:00.000Z", "vehicle_id": "VH_001", "trip_id": "trip1" }
+]

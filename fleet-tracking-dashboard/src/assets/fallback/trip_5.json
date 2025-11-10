@@ -1,0 +1,6 @@
+[
+  { "event_id": "t5_e1", "event_type": "trip_started", "timestamp": "2025-11-03T07:59:00.000Z", "vehicle_id": "VH_005", "trip_id": "trip5", "location": { "lat": 41.8781, "lng": -87.6298 } },
+  { "event_id": "t5_e2", "event_type": "location_ping", "timestamp": "2025-11-03T08:02:30.000Z", "vehicle_id": "VH_005", "trip_id": "trip5", "location": { "lat": 41.8800, "lng": -87.6250 }, "movement": { "speed_kmh": 55 } },
+  { "event_id": "t5_e3", "event_type": "fuel_event", "timestamp": "2025-11-03T08:08:00.000Z", "vehicle_id": "VH_005", "trip_id": "trip5", "fuel_level": 42 },
+  { "event_id": "t5_e4", "event_type": "trip_completed", "timestamp": "2025-11-03T08:20:00.000Z", "vehicle_id": "VH_005", "trip_id": "trip5" }
+]
